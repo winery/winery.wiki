@@ -1,4 +1,5 @@
 - Check dependencies: `mvn dependency:tree -Dverbose`
+- Start a release: See https://www.eclipse.org/projects/handbook/#release
 
 ## Resources
 
