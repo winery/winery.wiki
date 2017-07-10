@@ -8,4 +8,6 @@ Currently, there are multiple sources of information:
 - https://wiki.eclipse.org/Winery
 - This wiki
 
+The repository-ui documentation is generated during `npm run build` process and can be found in `org.eclipse.winery.repository.ui/dist/doc` folder.
+
 We are in the process to consolidate this into less sources.
