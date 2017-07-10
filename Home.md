@@ -2,6 +2,10 @@ This wiki documents background on Winery.
 
 Currently, there are multiple sources of information:
 
-- http://eclipse.github.io/winery/
+- http://eclipse.github.io/winery/ (rendered from https://github.com/eclipse/winery/tree/master/docs).
+- https://gitpitch.com/eclipse/winery (rendered from https://github.com/eclipse/winery/blob/master/PITCHME.md)
 - https://github.com/eclipse/winery/blob/master/README.md
+- https://wiki.eclipse.org/Winery
 - This wiki
+
+We are in the process to consolidate this into less sources.
