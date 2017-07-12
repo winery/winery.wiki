@@ -6,4 +6,5 @@
 
 ## Resources
 
+- [Eclipse Foundation Inc., Due Diligence Process](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf)
 - [SOA PMC Mailinglist Archives](https://dev.eclipse.org/mhonarc/lists/soa-pmc/)
