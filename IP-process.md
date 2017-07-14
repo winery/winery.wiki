@@ -1,4 +1,6 @@
 - Check dependencies: `mvn dependency:tree -Dverbose`
+  1. Check [IPZilla](https://dev.eclipse.org/ipzilla/)
+  2. If necessary, create CQ via https://portal.eclipse.org
 - Start a release: See https://www.eclipse.org/projects/handbook/#release
 - Pull-Request: If more than 1000 LOC:
   1. Convert commit of PR to a patch: `git format-patch -1 COMMITID`
