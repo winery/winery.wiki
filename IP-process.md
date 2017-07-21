@@ -7,6 +7,7 @@
   1. Or [ZIP all differences](https://stackoverflow.com/a/20686113/873282):
      `git archive -o patch.zip a9359f9 $(git diff --name-only a9359f9^..a9359f9)`
   2. Create CQ via https://portal.eclipse.org
+  3. If requested, generate a ZIP containing all modified files: `git archive -o update.zip HEAD $(git diff --name-only HEAD^)`. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
 
 ## Resources
 
