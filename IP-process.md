@@ -4,10 +4,9 @@
 - Start a release: See https://www.eclipse.org/projects/handbook/#release
 - Pull-Request: If more than 1000 LOC:
   1. Convert commit of PR to a patch: `git format-patch -1 COMMITID`
-  1. Or [ZIP all differences](https://stackoverflow.com/a/20686113/873282):
+  2. Or [ZIP all changes file a whole](https://stackoverflow.com/a/20686113/873282):
      `git archive -o patch.zip a9359f9 $(git diff --name-only a9359f9^..a9359f9)`
-  2. Create CQ via https://portal.eclipse.org
-  3. If requested, generate a ZIP containing all modified files: `git archive -o update.zip HEAD $(git diff --name-only HEAD^)`. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
+  3. Create CQ via https://portal.eclipse.org. During fileupload, ensure that you ticked `patch` in case you created a patch. This is very important for successful IP review. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
 
 ## Resources
 
