@@ -10,5 +10,6 @@
 
 ## Resources
 
+- [The Eclipse IP Process in Eight Cartoons](https://www.eclipse.org/projects/dev_process/ip-process-in-cartoons.php)
 - [Eclipse Foundation Inc., Due Diligence Process](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf)
 - [SOA PMC Mailinglist Archives](https://dev.eclipse.org/mhonarc/lists/soa-pmc/)
