@@ -8,6 +8,11 @@
      `git archive -o patch.zip a9359f9 $(git diff --name-only a9359f9^..a9359f9)`
   3. Create CQ via https://portal.eclipse.org. During fileupload, ensure that you ticked `patch` in case you created a patch. This is very important for successful IP review. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
 
+## Works-with / build-only / test-only
+
+- http://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies
+- Example: https://dev.eclipse.org/ipzilla/show_bug.cgi?id=12315 plus https://dev.eclipse.org/mhonarc/lists/soa-pmc/msg02043.html
+
 ## Resources
 
 - [The Eclipse IP Process in Eight Cartoons](https://www.eclipse.org/projects/dev_process/ip-process-in-cartoons.php)
