@@ -6,3 +6,7 @@
 - Information about Jenkins https://wiki.eclipse.org/Jenkins
 - Issues while switching from Travis
   - https when fetching via bower: https://bugs.eclipse.org/bugs/show_bug.cgi?id=521092
+
+## Build publishing
+
+- Signed .jars should be published to https://repo.eclipse.org/content/repositories/winery-snapshots/org/eclipse/winery/
