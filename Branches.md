@@ -13,9 +13,8 @@ See https://github.com/eclipse/winery/branches/all and https://github.com/opento
 
 - [ipsm](https://github.com/eclipse/winery/tree/ipsm) - @timur87's dissertation improvements
 - [yamlsupport](https://github.com/OpenTOSCA/winery/tree/yamlsupport) - Adds support of YAML
-- [adddeploymentartifactspecification](https://github.com/OpenTOSCA/winery/tree/adddeploymentartifactspecification)
 - [movepropertyaccess](https://github.com/OpenTOSCA/winery/tree/movepropertyaccess)
-
+- [addservicetemplatesplitting](https://github.com/OpenTOSCA/winery/tree/addservicetemplatesplitting)
 ## Student's work
 
 - [increasetestcoverage](https://github.com/OpenTOSCA/winery/tree/increasetestcoverage) - EnPRo 2017
