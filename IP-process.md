@@ -1,4 +1,4 @@
-- Check dependencies: `mvn compile dependency:tree -Dverbose`. You need to add `compile`, because otherwise old versions are taken. See https://stackoverflow.com/a/43200633/873282.
+- Check dependencies: `mvn compile dependency:tree -Dverbose`. You need to add `compile`, because otherwise old versions are taken. See https://stackoverflow.com/a/1905927/873282.
   1. Check [IPZilla](https://dev.eclipse.org/ipzilla/)
   2. If necessary, create CQ via https://portal.eclipse.org
 - Start a release: See https://www.eclipse.org/projects/handbook/#release
