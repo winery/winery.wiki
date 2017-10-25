@@ -14,6 +14,10 @@
 - http://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies
 - Example: https://dev.eclipse.org/ipzilla/show_bug.cgi?id=12315 plus https://dev.eclipse.org/mhonarc/lists/soa-pmc/msg02043.html
 
+## Double-Checks
+
+- Check the output of https://www.eclipse.org/projects/tools/about.php?id=soa.winery
+
 ## Resources
 
 - [The Eclipse IP Process in Eight Cartoons](https://www.eclipse.org/projects/dev_process/ip-process-in-cartoons.php)
