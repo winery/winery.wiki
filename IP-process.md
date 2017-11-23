@@ -7,7 +7,7 @@
   2. Convert commit of PR to a patch: `git format-patch -1 COMMITID`
   3. Or [ZIP all changes file a whole](https://stackoverflow.com/a/20686113/873282):
      `git archive -o patch.zip a9359f9 $(git diff --name-only a9359f9^..a9359f9)`
-  4. Create CQ via https://portal.eclipse.org. During fileupload, ensure that you ticked `patch` in case you created a patch. This is very important for successful IP review. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
+  4. Create CQ via https://portal.eclipse.org -> https://www.eclipse.org/projects/project.php?id=soa.winery&action=cq. During fileupload, ensure that you ticked `patch` in case you created a patch. This is very important for successful IP review. See [CQ 13801](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=13801) for an example.
 
 ## Works-with / build-only / test-only
 
