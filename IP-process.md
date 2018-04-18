@@ -13,6 +13,7 @@
 
 - http://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies
 - Example: https://dev.eclipse.org/ipzilla/show_bug.cgi?id=12315 plus https://dev.eclipse.org/mhonarc/lists/soa-pmc/msg02043.html
+- Test dependency tree: `mvn test dependency:tree -DskipTests=true` ([source](https://stackoverflow.com/a/20867713/873282))
 
 ## Double-Checks
 
