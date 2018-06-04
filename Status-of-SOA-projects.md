@@ -8,7 +8,7 @@ This lists the state of all [Eclipse SOA projects](https://projects.eclipse.org/
 | Eclipse Winery | n/a | 2018-05-31 | https://projects.eclipse.org/projects/soa.winery/governance | https://github.com/eclipse/winery | [active](https://dev.eclipse.org/mhonarc/lists/soa-pmc/msg02079.html) |
 | Mangrove - SOA Modeling Framework | n/a | 2015-02-23 | https://projects.eclipse.org/projects/soa.mangrove/governance | http://git.eclipse.org/c/mangrove/org.eclipse.mangrove.git/log/ | [active](https://dev.eclipse.org/mhonarc/lists/soa-pmc/msg02078.html) |
 
-
+Similar statistics: https://www.eclipse.org/projects/tools/report.php?id=soa -- only available after login.
 
 ## Terminated
 
