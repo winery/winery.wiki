@@ -1,6 +1,7 @@
 - Check dependencies: `mvn compile dependency:tree -Dverbose`. You need to add `compile`, because otherwise old versions are taken. See https://stackoverflow.com/a/1905927/873282.
   1. Check [IPZilla](https://dev.eclipse.org/ipzilla/)
   2. If necessary, create CQ via https://portal.eclipse.org
+     - > With respect to Angular being a large codebase, if all components you require originate from Angular itself (one origin), you may attach all components to one CQ as separate attachments).  
 - Start a release: See https://www.eclipse.org/projects/handbook/#release
 - Pull-Request: If more than 1000 LOC:
   1. `git fetch origin`
